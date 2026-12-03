@@ -20,9 +20,9 @@ That which is a common locus of:
    ངེས་པས་ལྟོས་པ་འགོག་པའི་རྟགས་ཡང་དག
 
 **Illustrations:**
-1. Taking the subject - white cloth - by merely existing, its colour is not certain because its changing to [another] colour necessarily depends upon a cause that arises subsequent to it.
-   གོས་དཀར་པོ་ཆོས་ཅན། རང་གྲུབ་ཙམ་ནས་ཚོན་ཅན་དུ་མ་ངེས་ཏེ། རང་ཉིད་ཚོན་ཅན་དུ་འགྱུར་བ་རང་ལས་ཕྱིས་འབྱུང་གི་རྒྱུ་ལ་ལྟོས་དགོས་པའི་ཕྱིར།
-2. Taking the subject - product - its disintegration does not depend upon other causes and conditions that arise subsequent to it because it is definite to disintegrate by merely existing.
+1. The subject - white cloth - by merely existing, its colour is not certain because its changing to [another] colour necessarily depends upon a cause that arises subsequent to it.
+   གོས་དཀར་པོ་ཆོས་ཅན། རང་གྲུབ་ཙམ་ནས་ཚོན་ཅན་དུ་མ་ངེས་ཏེ། རང་ཉིད་ཚོན་ཅན་དུ་འགྱུར་བ་རང་ལས་ཕྱིས་འབྱུང་གི་རྒྱུ་ལ་ལྟོས་དགོས་པའི་ཕྱིར།<br><br>
+2. The subject - product - its disintegration does not depend upon other causes and conditions that arise subsequent to it because it is definite to disintegrate by merely existing.
    བྱས་པ་ཆོས་ཅན། རང་ཉིད་འཇིག་པ་རང་ལས་ཕྱིས་འབྱུང་གི་རྒྱུ་རྐྱེན་གཞན་ལ་མི་ལྟོས་ཏེ། རང་གྲུབ་ཙམ་ནས་འཇིག་ངེས་ཡིན་པའི་ཕྱིར།
 
 ---

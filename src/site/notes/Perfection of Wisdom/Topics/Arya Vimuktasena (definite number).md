@@ -22,7 +22,7 @@ Therefore, although Arya Vimuktasena asserts the Exalted Wisdom Dharmakaya, he d
 ཁྱད་པར་གསུམ་ལྡན་གྱི་སངས་རྒྱས་ཀྱི་ཡེ་ཤེས་ཆོས་ཅན། སངས་རྒྱས་ཀྱི་སྐུ་མ་ཡིན་པར་ཐལ། སངས་རྒྱས་ཀྱི་སྐུ་ལ་གསུམ་པོ་དེར་གྲངས་ངེས་པ་གང་ཞིག 
 ངོ་བོ་ཉིད་སྐུ་ཡང་མ་ཡིན། ལོངས་སྤྱོད་རྫོགས་སྐུ་ཡང་མ་ཡིན། སྤྲུལ་སྐུ་ཡང་མ་ཡིན་པའི་ཕྱིར།
 Those who assert Four Buddha Bodies:
-Taking the subject - the Buddha's exalted wisdom possessing the three qualities (in accordance with those assertions that the Buddha Bodies are definite in number as the three: Nature, Enjoyment, and Emanation) - it follows that it is not a Buddha Body because 1) the Buddha Bodies are definite in number as those three and 2) it is neither the Nature Body, the Complete Enjoyment Body, or the Emanation Body.
+The subject - the Buddha's exalted wisdom possessing the three qualities (in accordance with those assertions that the Buddha Bodies are definite in number as the three: Nature, Enjoyment, and Emanation) - it follows that it is not a Buddha Body because 1) the Buddha Bodies are definite in number as those three and 2) it is neither the Nature Body, the Complete Enjoyment Body, or the Emanation Body.
 
 ཁྱད་ཆོས་ཕྱི་མ་འདིས་འཕགས་པ་གྲོལ་སྡེས་ཁྱད་པར་གསུམ་ལྡན་གྱི་ཡེ་ཤེས་ཁས་ལེན་དགོས་པའི་རྒྱུ་མཚན་བསྟན་ཏེ། 
 ཡོན་ཏན་དེ་དག་མེད་ན་བདག་རྐྱེན་མེད་པའི་ཕྱིར་བདག་འབྲས་ཆོས་སྟོན་པ་སོགས་མེད་པར་ཐལ་བའི་སྐྱོན་ཡོད་པའི་ཕྱིར།

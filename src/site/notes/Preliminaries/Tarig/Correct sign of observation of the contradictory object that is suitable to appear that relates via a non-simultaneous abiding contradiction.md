@@ -23,18 +23,29 @@ That which is the common locus of:
    རྒྱུ་དང་འགལ་བའི་འབྲས་བུ་དམིགས་པའི་རྟགས་ཡང་དག
 
 **Illustrations:**
-1. Taking the subject - in the east that is pervasively covered with a great powerful fire - continuous coldness does not exist because of being pervasively covered with a great powerful fire.
-2. Taking the subject - in the east that is pervasively covered with a great powerful fire - the continuous result of coldness, i.e. goosebumps, does not exist because of being pervasively covered with a great powerful fire.
-3. Taking the subject - in the east that is pervasively covered with a great powerful fire - continuous feeling of snow does not exist because of being pervasively covered with a great powerful fire.
-4. Taking the subject - in the east that is pervasively covered with billowing smoke - continuous coldness does not exist because of being pervasively covered with billowing smoke.
-5. Taking the subject - in the east that is pervasively covered with billowing smoke - the continuous result of coldness, i.e. goosebumps, does not exist because of being pervasively covered with billowing smoke.
+
+1. The subject - in the east that is pervasively covered with a great powerful fire - continuous coldness does not exist because of being pervasively covered with a great powerful fire.
+   མེ་སྟོབས་ཆེན་པོས་ཁྱབ་པར་ནོན་པའི་ཤར་ཕྱོགས་ལ་ཆོས་ཅན། གྲང་རེག་རྒྱུན་ཆགས་མེད་དེ། མེ་སྟོབས་ཆེན་པོས་ཁྱབ་པར་ནོན་པའི་ཕྱིར།<br><br>
+2. The subject - in the east that is pervasively covered with a great powerful fire - continuous goosebumps (the result of coldness) does not exist because of being pervasively covered with a great powerful fire.
+   མེ་སྟོབས་ཆེན་པོས་ཁྱབ་པར་ནོན་པའི་ཤར་ཕྱོགས་ལ་ཆོས་ཅན། གྲང་འབྲས་སྤུ་ལོང་བྱེད་རྒྱུན་ཆགས་མེད་དེ། མེ་སྟོབས་ཆེན་པོས་ཁྱབ་པར་ནོན་པའི་ཕྱིར།<br><br>
+3. The subject - in the east that is pervasively covered with a great powerful fire - continuous feeling of snow does not exist because of being pervasively covered with a great powerful fire.
+   མེ་སྟོབས་ཆེན་པོས་ཁྱབ་པར་ནོན་པའི་ཤར་ཕྱོགས་ལ་ཆོས་ཅན། ཁ་བའི་རེག་པ་རྒྱུན་ཆགས་མེད་དེ། མེ་སྟོབས་ཆེན་པོས་ཁྱབ་པར་ནོན་པའི་ཕྱིར།<br><br>
+4. The subject - in the east that is pervasively covered with billowing smoke - continuous coldness does not exist because of being pervasively covered with billowing smoke.
+   དུ་བ་དྲག་ཕྱུར་བས་ཁྱབ་པར་ནོན་པའི་ཤར་ཕྱོགས་ལ་ཆོས་ཅན། གྲང་རེག་རྒྱུན་ཆགས་མེད་དེ། དུ་བ་དྲག་དུ་ཕྱུར་བས་ཁྱབ་པར་ནོན་པའི་ཕྱིར།<br><br>
+5. The subject - in the east that is pervasively covered with billowing smoke - continuous goosebumps (the result of coldness) does not exist because of being pervasively covered with billowing smoke.
+   དུ་བ་དྲག་ཕྱུར་བས་ཁྱབ་པར་ནོན་པའི་ཤར་ཕྱོགས་ལ་ཆོས་ཅན། གྲང་འབྲས་སྤུ་ལོང་བྱེད་རྒྱུན་ཆགས་མེད་དེ། དུ་བ་དྲག་དུ་ཕྱུར་བས་ཁྱབ་པར་ནོན་པའི་ཕྱིར།
 
 **Divisions:**
-1. That which is matter - i.e. the above examples
-2. That which is consciousness:
-   Taking the subject - the uninterrupted path of the Hearer path of meditation that is the direct antidote to grasping to the self of persons - it is a non-simultaneous abider as a non-harmer with the grasping to the self of persons because of being the direct antidote to the grasping to the self of persons.
-3. That which is a non-associated compositional factor:
-   Taking the subject - the crow in the east - it is a non-simultaneous abider as a non-harmer with an owl because of being a crow.
+1. *That which is matter* - i.e. the above examples
+   བེམ་པོར་གྱུར་པའི་ལྷན་ཅིག་མི་གནས་འགལ་ལ་བརྟེན་པའི་འགལ་དམིགས་ཀྱི་རྟགས་ཡང་དག
+2. *That which is consciousness*
+   ཤེས་པར་གྱུར་པའི་ལྷན་ཅིག་མི་གནས་འགལ་ལ་བརྟེན་པའི་འགལ་དམིགས་ཀྱི་རྟགས་ཡང་དག
+   e.g. The subject - the uninterrupted path of the Hearer path of meditation that is the direct antidote to the apprehension of a self of persons - it does not simultaneously abide as a non-harmer with the apprehension of a self of persons because of being the direct antidote to the apprehension of a self of persons.
+   གང་ཟག་གི་བདག་འཛིན་གྱི་དངོས་གཉེན་དུ་གྱུར་པའི་ཉན་ཐོས་ཀྱི་སྒོམ་ལམ་ཆད་མེད་ལམ་ཆོས་ཅན། གང་ཟག་གི་བདག་འཛིན་དང་གནོད་མེད་དུ་ལྷན་ཅིག་དུ་མི་གནས་ཏེ། གང་ཟག་གི་བདག་འཛིན་གྱི་དངོས་གཉེན་ཡིན་པའི་ཕྱིར།
+3. *That which is a non-associated compositional factor*
+   ལྡན་མིན་འདུ་བྱེད་དུ་གྱུར་པའི་ལྷན་ཅིག་མི་གནས་འགལ་ལ་བརྟེན་པའི་འགལ་དམིགས་ཀྱི་རྟགས་ཡང་དག
+   e.g. The subject - the crow in the east - it does not simultaneously abide as a non-harmer with an owl because of being a crow.
+   ཤར་ཕྱོགས་ཀྱི་བྱ་རོག་ཆོས་ཅན། འུག་པ་དང་གནོད་མེད་དུ་ལྷན་ཅིག་ཏུ་མི་གནས་ཏེ། བྱ་རོག་ཡིན་པའི་ཕྱིར།
 
 ---
 Up a level: [[Preliminaries/Tarig/Correct sign of observation of the contradictory object that is suitable to appear\|Correct sign of observation of the contradictory object that is suitable to appear]]

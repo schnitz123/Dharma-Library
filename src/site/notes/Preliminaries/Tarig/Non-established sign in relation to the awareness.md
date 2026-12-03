@@ -4,13 +4,13 @@
 
 1. **Non-established sign due to doubting the entity of the sign** 
    རྟགས་ཀྱི་ངོ་བོ་ལ་ཐེ་ཚོམ་ཟོས་ནས་མ་གྲུབ་པའི་གཏན་ཚིགས།
-   For a person for whom a meat-eater is a suprasensory object: The subject - sound - it is impermanent because meat-eaters are a cognised-object of valid cognition.
+   For a person for whom a flesh-eater is a suprasensory object: The subject - sound - it is impermanent because flesh-eaters are a cognised-object of valid cognition.
    ཤ་ཟ་བསྐལ་དོན་དུ་སོང་བའི་གང་ཟག་གི་ངོར། སྒྲ་ཆོས་ཅན། མི་རྟག་སྟེ། ཤ་ཟ་ཚད་མའི་གཞལ་བྱ་ཡིན་པའི་ཕྱིར།
 <br>
 
 2. **Non-established sign due to doubting the entity of the subject** 
    ཆོས་ཅན་གྱི་ངོ་བོ་ལ་ཐེ་ཚོམ་ཟོས་ནས་མ་གྲུབ་པའི་གཏན་ཚིགས།
-   For a person for whom a smell-eater is a suprasensory object: The subject - a smell-eater's singing - it is impermanent because of being a product.
+   For a person for whom a smell-eater is a suprasensory object: The subject - a flesh-eater's singing - it is impermanent because of being a product.
    དྲི་ཟ་བསྐལ་དོན་དུ་སོང་བའི་གང་ཟག་གི་ངོར། དྲི་ཟའི་གླུ་དབྱངས་ཆོས་ཅན། མི་རྟག་སྟེ། བྱས་པའི་ཕྱིར།
 <br>
 3. **Non-established sign due to doubting the relation between subject and sign** 
