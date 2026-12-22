@@ -26,4 +26,4 @@ Moreover, product is the contradictory sign in the proof that sound is permanent
 There does not exist a contradictory sign in the proof that sound is impermanent because if it is an incorrect sign in the proof that sound is impermanent, then it is necessarily either an [[Preliminaries/Tarig/Indefinite sign in the proof of that\|Indefinite sign in the proof of that]] or a [[Preliminaries/Tarig/Non-established sign in the proof of that\|Non-established sign in the proof of that]].
 
 ---
-Up a level: [[Preliminaries/Tarig/Pseudo signs\|Pseudo signs]]
+Up a level: [[Preliminaries/Tarig/Incorrect signs\|Incorrect signs]]

@@ -10,7 +10,7 @@ If it is either an existent or a non-existent, it is pervaded by being a sign in
 
 **Divisions**:
 1. [[Preliminaries/Tarig/Correct sign\|Correct sign]] རྟགས་ཡང་དག
-2. [[Preliminaries/Tarig/Pseudo signs\|Pseudo signs]] རྟགས་ལྟར་སྣང་།
+2. [[Preliminaries/Tarig/Incorrect signs\|Incorrect signs]] རྟགས་ལྟར་སྣང་།
 
 ---
 See also: [[Preliminaries/Tarig/Parts of the Syllogism\|Parts of the Syllogism]]

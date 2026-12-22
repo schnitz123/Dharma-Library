@@ -14,4 +14,4 @@
 3. [[Preliminaries/Tarig/Non-established sign in relation to the opponent\|Non-established sign in relation to the opponent]] རྒོལ་བ་ལ་ལྟོས་ནས་མ་གྲུབ་པའི་གཏན་ཚིགས།
 
 ---
-Up a level: [[Preliminaries/Tarig/Pseudo signs\|Pseudo signs]]
+Up a level: [[Preliminaries/Tarig/Incorrect signs\|Incorrect signs]]

@@ -18,7 +18,7 @@ That which is the common locus of:
 
 དེ་སྒྲུབ་ཀྱི་ཕྱོགས་ཆོས་ཅན་གྱི་གཏན་ཚིགས་ལྟར་སྣང་ཡང་ཡིན། དེ་སྒྲུབ་ཀྱི་འགལ་རྟགས་མ་ཡིན་པའི་གཞི་མཐུན་པ། དེ་སྒྲུབ་ཀྱི་མ་ངེས་པའི་གཏན་ཚིགས་ཀྱི་མཚན་ཉིད།
 **(Pramanavartika:) Definition of indefinite reason in the proof of that:** The common-locus of
-1. being a pseudo-reason where the property of the position in the proof of that holds and
+1. being an incorrect reason where the property of the position in the proof of that holds and
 2. is not a [[Preliminaries/Tarig/Contradictory sign in the proof of that\|Contradictory sign in the proof of that]].
 
 
@@ -27,4 +27,4 @@ That which is the common locus of:
 2. [[Preliminaries/Tarig/Common indefinite sign in the proof of that\|Common indefinite sign in the proof of that]] དེ་སྒྲུབ་ཀྱི་ཐུན་མོང་བའི་མ་ངེས་པའི་གཏན་ཚིགས།
 
 ---
-Up a level: [[Preliminaries/Tarig/Pseudo signs\|Pseudo signs]]
+Up a level: [[Preliminaries/Tarig/Incorrect signs\|Incorrect signs]]

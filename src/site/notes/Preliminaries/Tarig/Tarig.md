@@ -10,7 +10,7 @@
 
 [[Preliminaries/Tarig/Three Modes\|Three Modes]]
 
-[[Preliminaries/Tarig/Pseudo signs\|Pseudo signs]]
+[[Preliminaries/Tarig/Incorrect signs\|Incorrect signs]]
 
 [[Preliminaries/Tarig/Consequences\|Consequences]]
 

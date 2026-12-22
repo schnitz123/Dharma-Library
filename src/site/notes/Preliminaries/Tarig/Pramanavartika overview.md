@@ -18,7 +18,7 @@
 			- collection of causes to proves the suitability of producing effect; therefore, not a 4th sign: 9
 			- collection of causes cannot prove definite production of effect: 10
 		- simultaneous: 11-12
-- 3d (pseudo-signs): 13 - 16
+- 3d (incorrect signs): 13 - 16
 	- incomplete collection of causes is not correct: 13
 	- general effect to particular cause is not correct: 14
 	- non-simultaneous different substances and not cause and effect is not correct: 15-16
